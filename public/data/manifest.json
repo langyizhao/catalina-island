@@ -1,0 +1,76 @@
+{
+  "generatedAt": "2026-12-28T17:19:18.293Z",
+  "origin": {
+    "lat": 33.3428,
+    "lon": -118.3278
+  },
+  "dems": {
+    "island": {
+      "file": "island-dem.bin",
+      "zoom": 13,
+      "txMin": 1396,
+      "txMax": 1404,
+      "tyMin": 3286,
+      "tyMax": 3291,
+      "width": 1152,
+      "height": 768,
+      "minElev": -18.6,
+      "maxElev": 638.17
+    },
+    "avalon": {
+      "file": "avalon-dem.bin",
+      "zoom": 15,
+      "txMin": 5611,
+      "txMax": 5615,
+      "tyMin": 13159,
+      "tyMax": 13163,
+      "width": 640,
+      "height": 640,
+      "minElev": -18.6,
+      "maxElev": 481.81
+    }
+  },
+  "imagery": {
+    "island": {
+      "file": "island-sat.jpg",
+      "zoom": 13,
+      "txMin": 1396,
+      "txMax": 1404,
+      "tyMin": 3286,
+      "tyMax": 3291,
+      "width": 2304,
+      "height": 1536
+    },
+    "avalon": {
+      "file": "avalon-sat.jpg",
+      "zoom": 16,
+      "txMin": 11223,
+      "txMax": 11231,
+      "tyMin": 26319,
+      "tyMax": 26327,
+      "width": 2304,
+      "height": 2304
+    },
+    "avalonCore": {
+      "file": "avalon-core-sat.jpg",
+      "zoom": 18,
+      "txMin": 44903,
+      "txMax": 44915,
+      "tyMin": 105285,
+      "tyMax": 105297,
+      "width": 3328,
+      "height": 3328
+    }
+  },
+  "osm": {
+    "file": "catalina-world.json",
+    "roads": 784,
+    "drivableRoads": 718,
+    "buildings": 1910,
+    "piers": 35,
+    "helipads": 2,
+    "trees": 528,
+    "pois": 86,
+    "coastlineRings": 59
+  }
+}
